@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "infoflowex"
+version = "0.1.0"
+description = "Ontology-guided biomedical information extraction with schema-conditioned LlamaFactory SFT"
+requires-python = ">=3.10"
+readme = "README.md"
+
+[project.scripts]
+infoflowex-prepare = "infoflowex.cli:prepare"
+infoflowex-evaluate = "infoflowex.cli:evaluate"
+
+[tool.setuptools.packages.find]
+where = ["src"]

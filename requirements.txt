@@ -1,0 +1,8 @@
+# Core corpus preparation and evaluation are Python-stdlib only.
+# Install the optional groups for full paper reproduction:
+llamafactory>=0.9.3
+transformers>=4.46
+accelerate>=1.0
+peft>=0.13
+sentence-transformers>=3.0
+numpy>=1.26

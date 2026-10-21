@@ -1,0 +1,29 @@
+{
+  "infoflowex_sft": {
+    "file_name": "processed/instruction_train.jsonl",
+    "columns": {
+      "prompt": "instruction",
+      "query": "input",
+      "response": "output",
+      "system": "system"
+    }
+  },
+  "infoflowex_validation": {
+    "file_name": "processed/instruction_validation.jsonl",
+    "columns": {
+      "prompt": "instruction",
+      "query": "input",
+      "response": "output",
+      "system": "system"
+    }
+  },
+  "infoflowex_test": {
+    "file_name": "processed/instruction_test.jsonl",
+    "columns": {
+      "prompt": "instruction",
+      "query": "input",
+      "response": "output",
+      "system": "system"
+    }
+  }
+}
